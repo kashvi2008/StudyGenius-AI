@@ -1,0 +1,148 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Chapter | A Better Way to Study{% endblock %}
+
+{% block body_class %}home-page{% endblock %}
+
+{% block content %}
+<section class="chapter-hero">
+    <div class="hero-orb orb-one"></div>
+    <div class="hero-orb orb-two"></div>
+    <div class="hero-grid-lines"></div>
+
+    <div class="container chapter-hero-inner">
+        <div class="hero-copy">
+            <div class="hero-eyebrow"><span></span> A BETTER WAY TO STUDY</div>
+            <h1>Everything you need<br><em>to move forward.</em></h1>
+            <p class="hero-lead">
+                Your notes, study material, questions, and schedule — all in one focused workspace.
+            </p>
+            <div class="hero-actions">
+                <a href="{% if user.is_authenticated %}{% url 'upload' %}{% else %}{% url 'accounts:login' %}{% endif %}" class="chapter-primary">
+                    Start a Chapter <span>→</span>
+                </a>
+                <a href="#features" class="chapter-secondary">Explore Chapter <span>↓</span></a>
+            </div>
+            <div class="hero-note">
+                <span class="note-check">✓</span>
+                Turn scattered material into a clear study path.
+            </div>
+        </div>
+
+        <div class="chapter-visual" aria-hidden="true">
+            <div class="visual-glow"></div>
+            <div class="workspace-window">
+                <div class="window-top">
+                    <div class="window-brand"><span class="mini-logo">C</span> Chapter</div>
+                    <div class="window-dots"><i></i><i></i><i></i></div>
+                </div>
+                <div class="workspace-body">
+                    <div class="workspace-sidebar">
+                        <div class="side-pill active"></div>
+                        <div class="side-pill"></div>
+                        <div class="side-pill"></div>
+                        <div class="side-pill short"></div>
+                    </div>
+                    <div class="workspace-main">
+                        <div class="workspace-kicker">TODAY'S FOCUS</div>
+                        <div class="workspace-heading">Computer Networks</div>
+                        <div class="progress-row"><span>Study progress</span><strong>68%</strong></div>
+                        <div class="progress-track"><span></span></div>
+                        <div class="mock-cards">
+                            <div class="mock-card">
+                                <span class="mock-icon">✦</span>
+                                <div><b>Summary</b><small>Key concepts ready</small></div>
+                            </div>
+                            <div class="mock-card">
+                                <span class="mock-icon">◈</span>
+                                <div><b>Practice</b><small>10 questions waiting</small></div>
+                            </div>
+                            <div class="mock-card wide">
+                                <span class="mock-icon">◷</span>
+                                <div><b>Next session</b><small>Routing Protocols · 7:00 PM</small></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-card floating-one"><span>✓</span><div><b>Study plan ready</b><small>Built around your exams</small></div></div>
+            <div class="floating-card floating-two"><b>4</b><small>active subjects</small></div>
+        </div>
+    </div>
+
+    <div class="hero-bottom container">
+        <div class="scroll-label"><span></span> SCROLL TO EXPLORE</div>
+        <div class="hero-rule"></div>
+        <div class="hero-caption">ONE WORKSPACE. EVERY CHAPTER.</div>
+    </div>
+</section>
+
+<section class="chapter-intro" id="features">
+    <div class="container">
+        <div class="intro-heading">
+            <span class="section-tag">BUILT FOR THE WAY YOU STUDY</span>
+            <h2>From <em>material</em> to mastery.</h2>
+            <p>Chapter takes the busywork out of studying so you can focus on understanding what matters.</p>
+        </div>
+
+        <div class="feature-showcase">
+            <article class="chapter-feature feature-large">
+                <div class="feature-index">01</div>
+                <div class="feature-symbol">✦</div>
+                <h3>Understand faster.</h3>
+                <p>Turn long study material into structured summaries and exam-ready revision notes.</p>
+                <div class="feature-lines"><span></span><span></span><span></span></div>
+            </article>
+            <article class="chapter-feature">
+                <div class="feature-index">02</div>
+                <div class="feature-symbol">◈</div>
+                <h3>Practice smarter.</h3>
+                <p>Generate flashcards and quizzes that help you actively recall what you studied.</p>
+                <div class="feature-chip">FLASHCARDS · QUIZZES</div>
+            </article>
+            <article class="chapter-feature">
+                <div class="feature-index">03</div>
+                <div class="feature-symbol">◷</div>
+                <h3>Stay on track.</h3>
+                <p>Build a study timetable around your subjects, exam dates, difficulty and available time.</p>
+                <div class="mini-calendar"><span>MON</span><b>18</b><span>THU</span><b>21</b><span>SUN</span><b>24</b></div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="chapter-process">
+    <div class="container">
+        <div class="process-heading">
+            <span class="section-tag">HOW IT WORKS</span>
+            <h2>Start with what you have.<br><em>Leave with a plan.</em></h2>
+        </div>
+        <div class="process-list">
+            <div class="process-item"><span>01</span><div><h3>Bring your material</h3><p>Upload your PDF, DOCX, PPTX or TXT notes.</p></div><b>→</b></div>
+            <div class="process-item"><span>02</span><div><h3>Make it useful</h3><p>Get summaries, revision notes, flashcards and quizzes.</p></div><b>→</b></div>
+            <div class="process-item"><span>03</span><div><h3>Keep moving</h3><p>Use your personalized timetable to turn preparation into progress.</p></div><b>→</b></div>
+        </div>
+    </div>
+</section>
+
+<section class="chapter-cta">
+    <div class="cta-glow"></div>
+    <div class="container">
+        <span class="section-tag">YOUR NEXT CHAPTER</span>
+        <h2>Ready to make studying simpler?</h2>
+        <p>Bring your material. Chapter will help you take it from there.</p>
+        <a href="{% if user.is_authenticated %}{% url 'upload' %}{% else %}{% url 'accounts:login' %}{% endif %}" class="chapter-primary">Start a Chapter <span>→</span></a>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('mousemove', function(e) {
+    document.documentElement.style.setProperty('--mouse-x', e.clientX + 'px');
+    document.documentElement.style.setProperty('--mouse-y', e.clientY + 'px');
+});
+</script>
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}
+About | Chapter
+{% endblock %}
+
+{% block body_class %}
+about-page
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="about-section">
+
+    <div class="container">
+
+        <div class="about-header">
+
+            <span class="section-tag">
+                ABOUT CHAPTER
+            </span>
+
+            <h1>
+                Learn Smarter with
+                <span>Artificial Intelligence</span>
+            </h1>
+
+            <p>
+                Chapter transforms your study materials into interactive
+                summaries, quizzes, flashcards, revision notes and personalized
+                study plans, helping students save time and improve learning.
+            </p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card">
+                <h2>Our Mission</h2>
+                <p>
+                    To simplify studying by using AI that converts ordinary notes
+                    into engaging learning experiences.
+                </p>
+            </div>
+            <div class="about-card">
+                <h2>Our Vision</h2>
+                <p>
+                    To become every student's intelligent study companion for
+                    faster learning and better academic performance.
+                </p>
+            </div>
+            <div class="about-card">
+                <h2>AI Features</h2>
+                <ul>
+                    <li>AI Summaries</li>
+                    <li>Flashcards</li>
+                    <li>Quiz Generator</li>
+                    <li>Revision Notes</li>
+                    <li>Study Planner</li>
+                    <li>PDF Export</li>
+                </ul>
+            </div>
+            <div class="about-card">
+                <h2>Why Choose Chapter?</h2>
+                <p>
+                    Upload once and instantly generate all your study resources
+                    from a single intelligent workspace.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

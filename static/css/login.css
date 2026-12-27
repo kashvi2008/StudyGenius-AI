@@ -1,0 +1,120 @@
+.login-page {
+    min-height: calc(100vh - 130px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.login-card {
+    width: 430px;
+    padding: 45px;
+    border-radius: 28px;
+    background: rgba(18, 18, 40, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45);
+    text-align: center;
+}
+
+.login-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #7958ff;
+    color: white;
+    font-size: 28px;
+    font-weight: 800;
+    box-shadow: 0 0 35px rgba(121, 88, 255, 0.45);
+}
+
+.login-card h1 {
+    margin: 0;
+    color: white;
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.login-subtitle {
+    margin: 12px 0 30px;
+    color: #b9b6d0;
+    font-size: 15px;
+}
+
+.login-card form {
+    text-align: left;
+}
+
+.login-card form p {
+    margin-bottom: 20px;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 8px;
+    color: #eee;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.login-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+    outline: none;
+    font-size: 15px;
+    transition: 0.25s;
+}
+
+.login-card input:focus {
+    border-color: #7958ff;
+    box-shadow: 0 0 18px rgba(121, 88, 255, 0.25);
+}
+
+.login-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 12px;
+    background: #7958ff;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.login-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(121, 88, 255, 0.35);
+}
+
+.login-error {
+    margin-top: 18px;
+    color: #ff7b91;
+    font-size: 14px;
+}
+
+.register-text {
+    margin-top: 25px;
+    color: #aaa7c0;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #9278ff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}

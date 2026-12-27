@@ -1,0 +1,160 @@
+body{
+    color:#fff;
+    font-family:'Manrope',sans-serif;
+}
+
+.page-background{
+    position:fixed;
+    inset:0;
+    z-index:-3;
+    background:url("../images/rest.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+}
+
+.about-section{
+    width:90%;
+    max-width:1200px;
+    margin:170px auto 80px;
+}
+
+.about-header{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-tag{
+    color:#8b6dff;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.about-header h1{
+    font-size:58px;
+    margin:20px 0;
+    line-height:1.2;
+}
+
+.about-header h1 span{
+    color:#8b6dff;
+}
+
+.about-header p{
+    max-width:800px;
+    margin:auto;
+    color:#d5d5e5;
+    font-size:19px;
+    line-height:1.8;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+}
+
+.about-card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+    padding:35px;
+    transition:.35s;
+}
+
+.about-card:hover{
+    transform:translateY(-8px);
+    border-color:#8b6dff;
+}
+
+.about-card h2{
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.about-card p{
+    color:#d8d8e7;
+    line-height:1.8;
+}
+
+.about-card ul{
+    margin-top:15px;
+    list-style:none;
+}
+
+.about-card ul li{
+    padding:12px 0;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    color:#d8d8e7;
+}
+
+.team-card{
+    margin-top:70px;
+    display:flex;
+    align-items:center;
+    gap:40px;
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:28px;
+    padding:45px;
+}
+
+.team-card h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.team-card p{
+    color:#d8d8e7;
+    line-height:1.8;
+}
+
+.wave{
+    width:170px;
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+}
+
+@media(max-width:900px){
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .team-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about-header h1{
+        font-size:42px;
+    }
+
+}
+a,
+button,
+label,
+input[type="submit"],
+input[type="button"],
+.btn-primary,
+.btn-secondary,
+.generate-btn,
+.upload-btn,
+.feature-card,
+.option-card,
+.difficulty button,
+.nav-links a{
+    cursor: pointer;
+}
