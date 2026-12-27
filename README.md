@@ -1,88 +1,89 @@
-# Chapter
+# StudyGenius AI 📚
+### Learn Smarter. Revise Faster. Achieve More.
 
-Django-based AI study workspace with authentication, file extraction, Gemini-generated study material, study planning, and PDF summary export.
+StudyGenius AI is an AI-powered study companion built with Django and Google Gemini AI.
 
-## 1. Create the environment
+It transforms uploaded study materials into structured learning resources, helping students study more efficiently.
+
+## Features
+
+- Upload PDF, DOCX, PPTX and TXT files.
+- Extract text from study materials.
+- Generate AI-powered summaries.
+- Create revision notes.
+- Generate flashcards.
+- Generate interactive quizzes.
+- Customize quiz difficulty and question count.
+- Organize study sessions using the study planner.
+- Export study summaries as PDF.
+
+## Tech Stack
+
+- Python
+- Django
+- HTML, CSS and JavaScript
+- Google Gemini AI
+- SQLite
+- PDFPlumber
+- python-docx
+- python-pptx
+
+## Installation
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/kashvi2008/StudyGenius-AI.git
+cd StudyGenius-AI
+```
+
+### 2. Create and activate a virtual environment
+
+**Windows:**
 
 ```bash
 python -m venv venv
-```
-
-Windows:
-
-```bash
 venv\Scripts\activate
 ```
 
-macOS/Linux:
+**macOS/Linux:**
 
 ```bash
+python3 -m venv venv
 source venv/bin/activate
 ```
 
-## 2. Install dependencies
+### 3. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 3. Configure `.env`
+### 4. Configure environment variables
 
-Copy `.env.example` to `.env`.
+Create a `.env` file in the project root:
 
-Add a valid `GEMINI_API_KEY`.
+```env
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
 
-For MySQL, set:
-
-```text
-MYSQL_DATABASE=genstudy
-MYSQL_USER=root
-MYSQL_PASSWORD=your_password
-MYSQL_HOST=127.0.0.1
-MYSQL_PORT=3306
+DJANGO_SECRET_KEY=replace-this-with-a-secure-secret-key
+DJANGO_DEBUG=1
+DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1,testserver
 ```
 
-If `MYSQL_DATABASE` is left empty, the project uses SQLite for local development.
+`GEMINI_API_KEY` is required. `GEMINI_MODEL` is optional and defaults to `gemini-3.5-flash-lite`.
 
-## 4. Run migrations
+### 5. Apply database migrations
 
 ```bash
 python manage.py migrate
 ```
 
-Create an admin account if needed:
-
-```bash
-python manage.py createsuperuser
-```
-
-## 5. Start the server
+### 6. Start the development server
 
 ```bash
 python manage.py runserver
 ```
 
-Open:
-
-```text
-http://127.0.0.1:8000/
-```
-
-## Main routes
-
-- `/` — Home
-- `/accounts/login/` — Login
-- `/accounts/register/` — Registration
-- `/upload/` — Authenticated upload page
-- `/study/` — Authenticated study workspace
-- `/planner/` — Study planner
-- `/about/` — About
-- `/admin/` — Django admin
-
-## Notes
-
-- Supported uploads: PDF, DOCX, PPTX, TXT.
-- Maximum upload size: 15 MB.
-- Uploaded study materials are associated with the logged-in user.
-- Summary PDF downloads are restricted to the owner.
-- The Gemini model defaults to `gemini-3.8-flash` and can be changed with `GEMINI_MODEL`.
+Open `http://127.0.0.1:8000/` in your browser.
